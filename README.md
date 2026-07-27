@@ -303,3 +303,16 @@ hadoop jar uberclasses/UberJob.jar UberDriver /path to input /path to output
 hdfs dfs -ls /path/to/output
 
 hdfs dfs -cat /path/to/output/part-r-00000
+
+
+
+Dispatching_base_number,Date,Active_vehicles,Trips
+B02512,2024-08-01,125,5600
+B02512,2024-08-02,130,5900
+B02512,2024-08-03,135,6000
+B02513,2024-08-01,150,7000
+B02513,2024-08-02,155,7500
+B02513,2024-08-03,160,7200
+B02514,2024-08-01,120,5300
+B02514,2024-08-02,110,4800
+B02514,2024-08-03,115,5100
